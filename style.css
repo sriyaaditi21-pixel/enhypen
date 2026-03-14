@@ -1,0 +1,484 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ec8dfa, #bcd2ff, #ffb7e7);
+    padding-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: pink;
+}
+
+.albums h1 {
+    margin-bottom: 40px;
+}
+
+.albums {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+.album-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.album-box {
+    width: 100%;
+    max-width: 230px;
+    height: 270px;  
+    background: white;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.album-box:hover {
+    transform: scale(1.05);
+}
+
+.album-box h2 {
+    font-size: 16px;
+    margin: 8px 0 5px;
+    line-height: 1.2;
+
+    min-height: 40px; 
+}
+
+.album-box:hover {
+    transform: scale(1.05);
+}
+
+nav {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;      
+    margin: 0;
+    padding: 0;
+    display: flex;         
+    justify-content: center; 
+    gap: 40px;            
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+nav ul li a:hover {
+    color: #ff9ed6;
+}
+
+.album-box img {
+    width: 100%;
+    height: 200px;   
+    object-fit: cover; 
+    border-radius: 12px;
+}
+
+
+.album-text {
+    position: absolute;
+    bottom: 0;              
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.6);  
+    color: white;
+    padding: 10px 0;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.about-section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 25px 30px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 15px;
+    text-align: center;
+    line-height: 1.6;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.page-title {
+    margin-top: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: serif;  
+    padding-top: 50px;
+}
+
+
+.main-content {
+    max-width: 1200px;
+    margin: 30px auto 0;
+    padding: 20px;
+    text-align: center;
+}
+
+.about-section {
+    max-width: 850px;
+    margin: 15px auto 40px;
+    padding: 22px 30px;
+
+    background: rgba(255, 255, 255, 0.75);
+    border-radius: 18px;
+
+    text-align: center;
+    line-height: 1.7;
+    font-size: 16px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.about-container {
+    max-width: 1000px;
+    margin: 120px auto 40px;
+    text-align: center;
+}
+
+.about-title {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+
+.about-section:hover {
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+
+.home-container {
+    max-width: 1200px;
+    margin: 4px auto 4px;
+    padding: 2px;
+    text-align: center;
+}
+
+.row {
+    display: flex;
+    gap: 30px;
+}
+
+.songs-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); 
+    grid-template-rows: repeat(2, auto); 
+    gap: 20px;
+    max-width: 1800px;
+    margin: 40px auto;
+    padding: 10px;
+}
+
+.song-box {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.song-box:hover {
+    transform: scale(1.05);
+}
+
+.song-box img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.song-box h2 {
+    padding: 12px;
+    font-size: 18px;
+}
+
+.song-img {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: black;
+    overflow: hidden;
+}
+
+.song-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    font-size: 50px;
+    color: white;
+
+    background: rgba(0,0,0,0.6);
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.song-box:hover .play-icon {
+    opacity: 1;
+}
+
+.song-box iframe {
+    width: 100%;
+    height: 170px; 
+    border: none;
+}
+
+.songs-title {
+    text-align: center;
+    font-size: 34px;
+    font-weight: bold;
+
+    margin-top: 80px;
+    margin-bottom: 30px;
+
+    color: #222;
+    letter-spacing: 1px;
+}
+
+/* Members Section */
+
+.members-title {
+    text-align: center;
+    margin: 50px 0 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.member-card {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.member-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.member-card h3 {
+    margin: 8px 0 5px;
+    font-size: 18px;
+}
+
+.member-card p {
+    margin: 3px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Pretty Members Table */
+
+.members-table {
+    width: 90%;
+    max-width: 800px;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    font-size: 16px;
+}
+
+/* Header */
+.members-table th {
+    background: #ff9ed6;
+    color: white;
+    padding: 12px;
+}
+
+/* Rows */
+.members-table td {
+    padding: 12px;
+    text-align: center;
+}
+
+/* Alternate colors */
+.members-table tr:nth-child(even) {
+    background: #fce4f1;
+}
+
+/* Hover effect */
+.members-table tr:hover {
+    background: #ffd6ea;
+    transition: 0.3s;
+}
+
+/* Members Section */
+
+.members-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 25px;
+    font-weight: bold;
+}
+
+.member-card:hover {
+    transform: translateY(-8px) scale(1.04);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+    transform: scale(1.05);
+}
+
+/* Member Card */
+
+.member-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+
+.member-card:hover {
+    transform: scale(1.05);
+}
+
+/* Member Image */
+
+.member-card img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+}
+
+/* Member Text */
+
+.member-card h3 {
+    margin: 10px 0 5px;
+    font-size: 18px;
+}
+
+.member-card p {
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: gray;
+}
+
+.members-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.members-container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .members-container {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .members-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.facts-container{
+    width:65%;
+    margin:40px auto;
+    padding:30px;
+    border-radius:20px;
+    background: rgba(0,0,0,0.5);
+    box-shadow:0 0 15px rgba(0,0,0,0.6);
+}
+
+.facts-container ul{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.facts-title{
+    text-align:center;
+    font-size:40px;
+    margin-top:80px;
+    color:white;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Albums</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(to right, #ec8dfa, #bcd2ff, #ffb7e7 );
+        }
+
+        nav {
+            background: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .home-container {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .page-title {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .albums {
+            display: grid;
+            grid-template-columns: repeat(4, 220px); /* 4 per row */
+            gap: 25px;
+            justify-content: center;
+            margin-bottom: 50px;
+        }
+
+        .album-box {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+        }
+
+        .album-box:hover {
+            transform: scale(1.05);
+        }
+
+        .album-box img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .album-text {
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .about-section {
+            background: white;
+            max-width: 700px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .about-section p {
+            line-height: 1.6;
+        }
+
+        @media (max-width: 900px) {
+            .albums {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <nav>
+        <a href="about.html">HOME</a>
+    <a href="albums.html">ALBUMS</a>
+    <a href="songs.html">SONGS</a>
+    <a href="index.html">FAVORITES</a>
+    <a href="facts.html">FACTS</a>
+    </nav>
+
+    <div class="home-container">
+        <h1 class="page-title">My Favorite Albums</h1>
+        <section class="albums">
+
+            <div class="album-box">
+                <img src="Border Day 1.png">
+                <div class="album-text">BORDER: Day 1</div>
+            </div>
+
+            <div class="album-box">
+                <img src="Border Carnival.jpeg">
+                <div class="album-text">BORDER: Carnival</div>
+            </div>
+
+            <div class="album-box">
+                <img src="Dark Blood.jpeg">
+                <div class="album-text">DARK BLOOD</div>
+            </div>
+            
+            <div class="album-box">
+            <img src="darkmoon.jpeg">
+            <div class="album-text">DARKMOON</div>
+            </div>
+
+            <div class="album-box">
+                <img src="romance untold.jpeg">
+                <div class="album-text">ROMANCE: UNTOLD</div>
+            </div>
+
+            <div class="album-box">
+                <img src="Romance untold daydream.jpeg">
+                <div class="album-text">ROMANCE: UNTOLD - daydream -</div>
+            </div>
+
+            <div class="album-box">
+                <img src="desireunleash.jpeg">
+                <div class="album-text">DESIRE: Unleash</div>
+            </div>
+
+            <div class="album-box">
+                <img src="thesinvanish2.jpeg">
+                <div class="album-text">THE SIN: Vanish</div>
+            </div>
+
+        </section>
+    </div>
+</body>
+</html>
+</div>
+</body>
+</html>
